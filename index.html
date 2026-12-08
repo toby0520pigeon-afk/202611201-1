@@ -1,0 +1,28 @@
+
+<!DOCTYPE html> <!-- 宣告 HTML5 文件 -->
+<html lang="zh-Hant"> <!-- 設定繁體中文 -->
+<head> <!-- 網頁標頭開始 -->
+  <meta charset="UTF-8"> <!-- 設定文字編碼 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 適應不同螢幕 -->
+  <title>3D 低多邊形漂浮公園</title> <!-- 設定網頁標題 -->
+  <style> /* 設定網頁樣式 */
+    html, body { /* 設定網頁與主體 */
+      margin: 0; /* 移除外距 */
+      padding: 0; /* 移除內距 */
+      width: 100%; /* 設定網頁寬度 */
+      height: 100%; /* 設定網頁高度 */
+      overflow: hidden; /* 隱藏捲軸 */
+      background: #c8eff8; /* 設定淡藍色背景 */
+    } /* 結束網頁主體設定 */
+    canvas { /* 設定畫布 */
+      display: block; /* 移除畫布底部空隙 */
+    } /* 結束畫布設定 */
+  </style> <!-- 結束網頁樣式 -->
+</head> <!-- 網頁標頭結束 -->
+<body> <!-- 網頁主體開始 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script> <!-- 載入 p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script> <!-- 載入 Three.js -->
+  <script src="scene.js"></script> <!-- 載入 3D 場景程式 -->
+  <script src="sketch.js"></script> <!-- 載入 p5.js 主程式 -->
+</body> <!-- 網頁主體結束 -->
+</html> <!-- HTML 文件結束 -->
